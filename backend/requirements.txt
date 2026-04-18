@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+httpx
+google-auth
+google-auth-oauthlib
+google-api-python-client
+python-dotenv
+beautifulsoup4
+python-dateutil
+apscheduler
+motor
+python-multipart
+openai
