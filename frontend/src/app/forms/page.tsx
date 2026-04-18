@@ -55,7 +55,7 @@ export default function FormAssist() {
           Form <span className="font-normal text-pink-200 drop-shadow-[0_0_15px_rgba(244,114,182,0.2)]">Assist</span>
         </h1>
         <p className="text-purple-200/60 font-light text-lg tracking-wide max-w-2xl">
-          Drop any documents. FRIDAY will securely cross-reference your MongoDB Identity Vault and automatically draft the answers.
+          Drop any documents. E.D.I.T.H will securely cross-reference your MongoDB Identity Vault and automatically draft the answers.
         </p>
       </header>
 

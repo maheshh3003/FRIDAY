@@ -48,7 +48,7 @@ export default function AuditPage() {
           Audit <span className="font-normal text-pink-200 drop-shadow-[0_0_15px_rgba(244,114,182,0.2)]">Log</span>
         </h1>
         <p className="text-purple-200/60 font-light tracking-wide max-w-xl mx-auto">
-          Complete transparency. Every action FRIDAY has autonomously executed is recorded here.
+          Complete transparency. Every action E.D.I.T.H has autonomously executed is recorded here.
         </p>
       </header>
 
@@ -80,7 +80,7 @@ export default function AuditPage() {
         </div>
 
         {events.length === 0 ? (
-          <p className="text-sm text-purple-200/40 text-center py-12 font-light">No audit events recorded yet. Actions will appear as FRIDAY processes your data.</p>
+          <p className="text-sm text-purple-200/40 text-center py-12 font-light">No audit events recorded yet. Actions will appear as E.D.I.T.H processes your data.</p>
         ) : (
           <div className="relative">
             {/* Vertical line */}

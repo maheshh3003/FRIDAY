@@ -83,7 +83,7 @@ export default function VaultOnboarding() {
           Identity <span className="font-normal text-pink-200 drop-shadow-[0_0_15px_rgba(244,114,182,0.2)]">Vault</span>
         </h1>
         <p className="text-purple-200/60 font-light tracking-wide max-w-xl mx-auto">
-          Configure multiple contexts (Personal, LLC). FRIDAY automatically decides which profile to use based on the document it reads.
+          Configure multiple contexts (Personal, LLC). E.D.I.T.H automatically decides which profile to use based on the document it reads.
         </p>
       </header>
 

@@ -34,7 +34,7 @@ export default function RootLayout({
                 <div className="w-3 h-3 rounded-full bg-pink-400/80 shadow-[0_0_10px_rgba(244,114,182,0.8)]"></div>
               </div>
               <span className="text-xl font-medium tracking-[0.2em] text-white/90 uppercase">
-                Fri<span className="font-medium text-pink-300">day</span>
+                E.D.I.<span className="font-medium text-pink-300">T.H.</span>
               </span>
             </Link>
 
